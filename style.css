@@ -1,0 +1,6 @@
+body { font-family: Arial, sans-serif; margin: 20px; }
+header { text-align: center; margin-bottom: 20px; }
+.form-table td { padding: 8px; }
+button { margin: 10px 5px; padding: 10px; }
+#history div { border: 1px solid #ccc; padding: 10px; margin: 5px 0; }
+img { max-width: 150px; display: block; margin-top: 5px; }

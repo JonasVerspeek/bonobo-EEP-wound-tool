@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bonobo Wound Annotation Tool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Bonobo Wound Annotation Tool</h1>
+    </header>
+
+    <table class="form-table">
+        <tr><td>Zoo:</td><td>
+            <select id="zooName" required>
+                <option value="">Select Zoo</option>
+                <option value="Antwerp Zoo">Antwerp Zoo</option>
+                <option value="Zoo X">Zoo X</option>
+            </select>
+        </td></tr>
+        <tr><td>Animal Name:</td><td><input type="text" id="animalName" required></td></tr>
+        <tr><td>Date:</td><td><input type="date" id="date" required></td></tr>
+        <tr><td>Severity Score:</td><td>
+            <select id="severity" required>
+                <option value="">Select</option>
+                <option value="1">1 - Superficial scratch</option>
+                <option value="2">2 - Shallow cut</option>
+                <option value="3">3 - Moderate wound</option>
+                <option value="4">4 - Deep wound</option>
+                <option value="5">5 - Severe wound</option>
+            </select>
+        </td></tr>
+        <tr><td>Upload Wound Photos:</td><td><input type="file" id="woundPhotos" accept="image/*" multiple></td></tr>
+        <tr><td>Additional Comments:</td><td><textarea id="comments" rows="3" cols="40"></textarea></td></tr>
+    </table>
+
+    <button type="button" id="submitWound">Submit Wound</button>
+    <button type="button" id="exportCSV">Export CSV</button>
+
+    <h2>History</h2>
+    <div id="history"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
